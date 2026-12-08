@@ -1,0 +1,47 @@
+default_shock_scenario:
+  name: "Regional Conflict & Tourism Contraction"
+  tourism_change_pct: -0.40
+  mall_footfall_change_pct: -0.30
+  flight_capacity_change_pct: -0.35
+  local_vip_resilience_multiplier: 1.05
+  customs_delay_extra_weeks: 0.50
+
+resilient_metiers:
+  - "Leather Goods"
+  - "Jewelry"
+  - "Watches"
+  - "Ready-to-Wear"
+  - "Home & Equestrian"
+
+tourist_sensitive_metiers:
+  - "Silk & Scarves"
+  - "Perfume & Beauty"
+  - "Fashion Accessories"
+
+playbook_actions:
+  Protect:
+    description: "Safeguard core permanent and client-critical stock in resilient or VIP-anchored boutiques."
+    replenishment_multiplier: 1.00
+    protect_ldc_buffer: true
+  Reduce:
+    description: "Trim replenishment intake for tourist-heavy stores or softer demand categories to avoid excess stock."
+    replenishment_multiplier: 0.45
+    protect_ldc_buffer: false
+  Redirect:
+    description: "Re-route scarce or imbalanced stock from shocked tourist hubs toward resilient local-VIP stores."
+    replenishment_multiplier: 0.75
+    protect_ldc_buffer: true
+  Hold:
+    description: "Pause non-urgent replenishment when stockroom capacity is tight, transit is delayed, or shock risk is severe."
+    replenishment_multiplier: 0.00
+    protect_ldc_buffer: true
+  Exit Review:
+    description: "Stop replenishment and review aged, temporal, or end-of-season stock for controlled destocking or commercial action."
+    replenishment_multiplier: 0.00
+    protect_ldc_buffer: false
+
+thresholds:
+  severe_shock_index: 0.35
+  high_exposure_wos: 8.0
+  exit_review_age_days: 150
+  min_recovery_readiness_score: 0.65
