@@ -1,4 +1,5 @@
 # **Crisis-Resilient Luxury Retail Replenishment & Stock Health Control Tower**
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-brightgreen)](https://replenishment-control-tower-n32iyhlugf8vkmqrjyzyxb.streamlit.app/)
 
 ## **Description**
 
